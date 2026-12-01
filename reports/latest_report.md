@@ -1,19 +1,19 @@
-# 大模型趋势日报 2026-11-30
+# 大模型趋势日报 2026-12-02
 
 ## OpenRouter 模型调用量
 
 | 排名 | 模型 | Tokens | 名次变化 | 数值变化 |
 | ---: | :--- | ---: | :--- | :--- |
-| 1 | [deepseek/deepseek-v4.1-flash-1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) | 100T | 0 | +9.4T (+10.4%) |
-| 2 | [tencent/hy4-flash](https://openrouter.ai/tencent/hy4-flash) | 26.6T | 0 | -4.2T (-13.6%) |
-| 3 | [deepseek/deepseek-v4.1-flash](https://openrouter.ai/deepseek/deepseek-v4.1-flash) | 13.5T | 0 | -300B (-2.2%) |
-| 4 | [z-ai/glm-5.3-flash](https://openrouter.ai/z-ai/glm-5.3-flash) | 12T | 0 | -200B (-1.6%) |
-| 5 | [openai/gpt-6-luna](https://openrouter.ai/openai/gpt-6-luna) | 7.39T | 0 | +10B (+0.1%) |
-| 6 | [anthropic/claude-opus-5.5](https://openrouter.ai/anthropic/claude-opus-5.5) | 6.55T | 0 | +100B (+1.6%) |
-| 7 | [minimax/minimax-m3.1-flash](https://openrouter.ai/minimax/minimax-m3.1-flash) | 4.76T | 0 | 0 (+0.0%) |
-| 8 | [moonshotai/kimi-k3.1-pro](https://openrouter.ai/moonshotai/kimi-k3.1-pro) | 4.71T | 0 | +20B (+0.4%) |
-| 9 | [z-ai/glm-5.3](https://openrouter.ai/z-ai/glm-5.3) | 4.37T | ↑1 | +80B (+1.9%) |
-| 10 | [nvidia/nemotron-3-ultra-550b-a55b:free](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free) | 4.33T | ↓1 | +20B (+0.5%) |
+| 1 | [deepseek/deepseek-v4.1-flash-1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) | 107T | 0 | +7T (+7.0%) |
+| 2 | [tencent/hy4-flash](https://openrouter.ai/tencent/hy4-flash) | 24.5T | 0 | -2.1T (-7.9%) |
+| 3 | [deepseek/deepseek-v4.1-flash](https://openrouter.ai/deepseek/deepseek-v4.1-flash) | 13.3T | 0 | -200B (-1.5%) |
+| 4 | [z-ai/glm-5.3-flash](https://openrouter.ai/z-ai/glm-5.3-flash) | 11.6T | 0 | -400B (-3.3%) |
+| 5 | [openai/gpt-6-luna](https://openrouter.ai/openai/gpt-6-luna) | 7.25T | 0 | -140B (-1.9%) |
+| 6 | [anthropic/claude-opus-5.5](https://openrouter.ai/anthropic/claude-opus-5.5) | 6.75T | 0 | +200B (+3.1%) |
+| 7 | [minimax/minimax-m3.1-flash](https://openrouter.ai/minimax/minimax-m3.1-flash) | 4.79T | 0 | +30B (+0.6%) |
+| 8 | [moonshotai/kimi-k3.1-pro](https://openrouter.ai/moonshotai/kimi-k3.1-pro) | 4.67T | 0 | -40B (-0.8%) |
+| 9 | [z-ai/glm-5.3](https://openrouter.ai/z-ai/glm-5.3) | 4.45T | 0 | +80B (+1.8%) |
+| 10 | [nvidia/nemotron-3-ultra-550b-a55b:free](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free) | 4.42T | 0 | +90B (+2.1%) |
 
 ## Arena 智能体
 
@@ -79,16 +79,16 @@
 
 | 排名 | 模型 | Arena 分数 | 名次变化 | 数值变化 |
 | ---: | :--- | ---: | :--- | :--- |
-| 1 | Claude Fable 5.1 (Max) | 1,514.8 | 0 | 0.0 |
-| 2 | Claude Opus 5 (High) | 1,508.7 | 0 | 0.0 |
-| 3 | Claude Opus 4.6 (High) | 1,507.6 | 0 | 0.0 |
-| 4 | Claude Opus 4.6 | 1,506.2 | 0 | 0.0 |
-| 5 | Claude Fable 5 (High) | 1,496.6 | 0 | 0.0 |
-| 6 | Claude Opus 4.7 (High) | 1,495.7 | 0 | 0.0 |
-| 7 | Claude Opus 4.7 | 1,494.8 | 0 | 0.0 |
-| 8 | GPT-5.5 (High) | 1,484.3 | 0 | 0.0 |
-| 9 | Gemini 3.8 Flash (High) | 1,481.9 | 0 | 0.0 |
-| 10 | Claude Sonnet 4.6 | 1,481.9 | 0 | 0.0 |
+| 1 | Claude Fable 5.1 (Max) | 1,514.0 | 0 | -0.9 |
+| 2 | Claude Opus 5 (High) | 1,508.6 | 0 | -0.1 |
+| 3 | Claude Opus 4.6 (High) | 1,507.3 | 0 | -0.3 |
+| 4 | Claude Opus 4.6 | 1,506.2 | 0 | +0.0 |
+| 5 | Claude Fable 5 (High) | 1,496.5 | 0 | -0.1 |
+| 6 | Claude Opus 4.7 (High) | 1,495.2 | 0 | -0.5 |
+| 7 | Claude Opus 4.7 | 1,494.9 | 0 | +0.1 |
+| 8 | GPT-5.5 (High) | 1,484.7 | 0 | +0.4 |
+| 9 | Gemini 3.8 Flash (High) | 1,483.9 | 0 | +1.9 |
+| 10 | Claude Sonnet 4.6 | 1,482.2 | 0 | +0.3 |
 
 ## Arena 搜索
 
@@ -109,61 +109,61 @@
 
 | 排名 | 模型 | Arena 分数 | 名次变化 | 数值变化 |
 | ---: | :--- | ---: | :--- | :--- |
-| 1 | GPT-Image-2.5 Sunburst | 1,429.7 | 0 | +0.7 |
-| 2 | GPT-Image-2.6 Sunburst (Medium) | 1,413.8 | 0 | +1.8 |
-| 3 | GPT-Image-2.5 Flare | 1,397.5 | 0 | -2.4 |
-| 4 | GPT-Image-2 (Medium) | 1,381.8 | ↑1 | +0.2 |
-| 5 | MAI-Image-2.7 | 1,377.9 | ↓1 | -6.6 |
-| 6 | GPT-Image-2.6 Flare (Medium) | 1,376.6 | 0 | +0.2 |
-| 7 | MAI-Image-2.6 | 1,328.9 | 0 | -0.1 |
-| 8 | Grok Imagine Image 2.0 | 1,317.6 | 0 | -0.6 |
-| 9 | Gemini Nano Banana 2.1 | 1,305.5 | 0 | +0.5 |
-| 10 | Reve 2.1 | 1,301.7 | 0 | +0.1 |
+| 1 | GPT-Image-2.5 Sunburst | 1,429.7 | 0 | 0.0 |
+| 2 | GPT-Image-2.6 Sunburst (Medium) | 1,413.8 | 0 | 0.0 |
+| 3 | GPT-Image-2.5 Flare | 1,397.5 | 0 | 0.0 |
+| 4 | GPT-Image-2 (Medium) | 1,381.8 | 0 | 0.0 |
+| 5 | MAI-Image-2.7 | 1,377.9 | 0 | 0.0 |
+| 6 | GPT-Image-2.6 Flare (Medium) | 1,376.6 | 0 | 0.0 |
+| 7 | MAI-Image-2.6 | 1,328.9 | 0 | 0.0 |
+| 8 | Grok Imagine Image 2.0 | 1,317.6 | 0 | 0.0 |
+| 9 | Gemini Nano Banana 2.1 | 1,305.5 | 0 | 0.0 |
+| 10 | Reve 2.1 | 1,301.7 | 0 | 0.0 |
 
 ## Arena 图像编辑
 
 | 排名 | 模型 | Arena 分数 | 名次变化 | 数值变化 |
 | ---: | :--- | ---: | :--- | :--- |
-| 1 | GPT-Image-2.5 Sunburst | 1,519.0 | 0 | +0.4 |
-| 2 | GPT-Image-2.5 Flare | 1,484.3 | 0 | +0.7 |
-| 3 | GPT-Image-2.6 Sunburst (Medium) | 1,480.4 | 0 | -0.3 |
-| 4 | MAI-Image-2.7 | 1,472.1 | 0 | -3.4 |
-| 5 | GPT-Image-2 (Medium) | 1,460.9 | 0 | -0.6 |
-| 6 | GPT-Image-2.6 Flare (Medium) | 1,458.5 | 0 | -2.2 |
-| 7 | Grok Imagine Image 2.0 | 1,437.9 | 0 | +0.6 |
-| 8 | MAI-Image-2.6 | 1,427.3 | 0 | -0.1 |
-| 9 | Grok Imagine Image 2.0 (20260801) | 1,418.9 | ↑1 | +0.2 |
-| 10 | Gemini Nano Banana 2.1 | 1,416.8 | ↓1 | -10.3 |
+| 1 | GPT-Image-2.5 Sunburst | 1,519.0 | 0 | 0.0 |
+| 2 | GPT-Image-2.5 Flare | 1,484.3 | 0 | 0.0 |
+| 3 | GPT-Image-2.6 Sunburst (Medium) | 1,480.4 | 0 | 0.0 |
+| 4 | MAI-Image-2.7 | 1,472.1 | 0 | 0.0 |
+| 5 | GPT-Image-2 (Medium) | 1,460.9 | 0 | 0.0 |
+| 6 | GPT-Image-2.6 Flare (Medium) | 1,458.5 | 0 | 0.0 |
+| 7 | Grok Imagine Image 2.0 | 1,437.9 | 0 | 0.0 |
+| 8 | MAI-Image-2.6 | 1,427.3 | 0 | 0.0 |
+| 9 | Grok Imagine Image 2.0 (20260801) | 1,418.9 | 0 | 0.0 |
+| 10 | Gemini Nano Banana 2.1 | 1,416.8 | 0 | 0.0 |
 
 ## Arena 文生视频
 
 | 排名 | 模型 | Arena 分数 | 名次变化 | 数值变化 |
 | ---: | :--- | ---: | :--- | :--- |
-| 1 | Gemini Omni 1.2 Flash | 1,540.1 | 0 | 0.0 |
-| 2 | Gemini Omni 1.1 Flash | 1,513.0 | 0 | 0.0 |
-| 3 | gemini-omni-flash | 1,509.4 | 0 | 0.0 |
-| 4 | FLUX 3 Video | 1,491.1 | 0 | 0.0 |
-| 5 | Grok Imagine Video 1.5 | 1,487.5 | 0 | 0.0 |
-| 6 | Dreamina Seedance 2.0 (720p) | 1,483.4 | 0 | 0.0 |
-| 7 | Dreamina Seedance 2.5 (720p) | 1,479.5 | 0 | 0.0 |
-| 8 | Wan 3.0 | 1,476.2 | 0 | 0.0 |
-| 9 | SkyReels V4 | 1,458.7 | 0 | 0.0 |
-| 10 | Muse Video | 1,457.1 | 0 | 0.0 |
+| 1 | Gemini Omni 1.2 Flash | 1,540.6 | 0 | +0.6 |
+| 2 | Gemini Omni 1.1 Flash | 1,513.6 | 0 | +0.6 |
+| 3 | gemini-omni-flash | 1,510.8 | 0 | +1.4 |
+| 4 | kling-4.0-20261103 | 1,505.4 | 新入榜 | 未知 |
+| 5 | Grok Imagine Video 1.5 | 1,487.4 | 0 | -0.1 |
+| 6 | Dreamina Seedance 2.5 (720p) | 1,487.0 | ↑1 | +7.5 |
+| 7 | Dreamina Seedance 2.0 (720p) | 1,479.8 | ↓1 | -3.6 |
+| 8 | Wan 3.0 | 1,476.4 | 0 | +0.2 |
+| 9 | Muse Video | 1,458.3 | ↑1 | +1.2 |
+| 10 | SkyReels V4 | 1,457.8 | ↓1 | -1.0 |
 
 ## Arena 图生视频
 
 | 排名 | 模型 | Arena 分数 | 名次变化 | 数值变化 |
 | ---: | :--- | ---: | :--- | :--- |
-| 1 | Gemini Omni 1.2 Flash | 1,503.0 | 0 | 0.0 |
-| 2 | Dreamina Seedance 2.5 (720p) | 1,494.1 | 0 | 0.0 |
-| 3 | MiniMax H3 | 1,493.4 | 0 | 0.0 |
-| 4 | Gemini Omni 1.1 Flash | 1,487.0 | 0 | 0.0 |
-| 5 | Wan 3.0 | 1,481.8 | 0 | 0.0 |
-| 6 | Dreamina Seedance 2.0 (720p) | 1,480.0 | 0 | 0.0 |
-| 7 | SkyReels V4 | 1,475.3 | 0 | 0.0 |
-| 8 | gemini-omni-flash | 1,462.8 | 0 | 0.0 |
-| 9 | HiDream-O1-Video-1.0 | 1,457.9 | 0 | 0.0 |
-| 10 | Grok Imagine Video 1.5 (720p) | 1,453.3 | 0 | 0.0 |
+| 1 | Gemini Omni 1.2 Flash | 1,510.3 | 0 | +7.3 |
+| 2 | kling-4.0-20261103 | 1,497.8 | 新入榜 | 未知 |
+| 3 | MiniMax H3 | 1,495.4 | 0 | +2.1 |
+| 4 | Dreamina Seedance 2.5 (720p) | 1,495.1 | ↓2 | +1.1 |
+| 5 | Gemini Omni 1.1 Flash | 1,487.7 | ↓1 | +0.7 |
+| 6 | Wan 3.0 | 1,482.7 | ↓1 | +0.9 |
+| 7 | Dreamina Seedance 2.0 (720p) | 1,478.9 | ↓1 | -1.1 |
+| 8 | SkyReels V4 | 1,477.5 | ↓1 | +2.2 |
+| 9 | gemini-omni-flash | 1,466.1 | ↓1 | +3.4 |
+| 10 | HiDream-O1-Video-1.0 | 1,456.7 | ↓1 | -1.3 |
 
 ## Arena 视频编辑
 
@@ -201,16 +201,15 @@
 | 排名 | 模型 | 分钟/任务 | 名次变化 | 数值变化 |
 | ---: | :--- | ---: | :--- | :--- |
 | 1 | GPT-6 Luna (low) (OpenAI) | 0.5 | 0 | 0 (+0.0%) |
-| 2 | gpt-oss-120b (high) (Cerebras) | 0.9 | 0 | 0 (+0.0%) |
-| 3 | GPT-6.1 Terra (low) (OpenAI) | 1.2 | ↑1 | -0.1 (-7.7%) |
+| 2 | gpt-oss-120b (high) (Cerebras) | 1 | 0 | +0.1 (+11.1%) |
 | 3 | Beam 1.0 (NVFP4) (Baseten) | 1.2 | 0 | 0 (+0.0%) |
-| 5 | Beam 1.0 (NVFP4) (CoreWeave) | 1.4 | 0 | -0.1 (-6.7%) |
-| 6 | Gemini 3.5 Flash-Lite AI Studio (Google) | 1.5 | ↓1 | 0 (+0.0%) |
-| 6 | Gemini 4 Hydrogen (low) (Google) | 1.5 | ↓1 | 0 (+0.0%) |
-| 6 | Beam 1.0 (NVFP4) (Nebius) | 1.5 | ↑4 | -0.1 (-6.3%) |
-| 9 | GPT-6.2 Sol (low) (OpenAI) | 1.6 | ↑4 | -0.2 (-11.1%) |
-| 9 | GPT-6 Luna (non-reasoning) (OpenAI) | 1.6 | ↓4 | +0.1 (+6.7%) |
-| 9 | Mistral Small 4 (Mistral) | 1.6 | ↓4 | +0.1 (+6.7%) |
+| 4 | GPT-6.1 Terra (low) (OpenAI) | 1.3 | ↓1 | +0.1 (+8.3%) |
+| 5 | Beam 1.0 (NVFP4) (CoreWeave) | 1.4 | 0 | 0 (+0.0%) |
+| 6 | Gemini 4 Hydrogen (low) (Google) | 1.5 | 0 | 0 (+0.0%) |
+| 6 | Beam 1.0 (NVFP4) (Nebius) | 1.5 | 0 | 0 (+0.0%) |
+| 8 | Gemini 3.5 Flash-Lite AI Studio (Google) | 1.6 | ↓2 | +0.1 (+6.7%) |
+| 8 | GPT-6 Luna (non-reasoning) (OpenAI) | 1.6 | ↑1 | 0 (+0.0%) |
+| 8 | Mistral Small 4 (Mistral) | 1.6 | ↑1 | 0 (+0.0%) |
 
 ## Artificial Analysis 任务成本
 
