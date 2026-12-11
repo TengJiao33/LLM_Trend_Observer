@@ -1,34 +1,34 @@
-# 大模型趋势日报 2026-12-11
+# 大模型趋势日报 2026-12-12
 
 ## OpenRouter 模型调用量
 
 | 排名 | 模型 | Tokens | 名次变化 | 数值变化 |
 | ---: | :--- | ---: | :--- | :--- |
-| 1 | [deepseek/deepseek-v4.1-flash-1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) | 71.7T | 0 | -500B (-0.7%) |
-| 2 | [z-ai/glm-5.3-flash](https://openrouter.ai/z-ai/glm-5.3-flash) | 14.4T | 0 | +900B (+6.7%) |
-| 3 | [deepseek/deepseek-v4.1-flash](https://openrouter.ai/deepseek/deepseek-v4.1-flash) | 12.6T | 0 | -100B (-0.8%) |
-| 4 | [anthropic/claude-opus-5.5](https://openrouter.ai/anthropic/claude-opus-5.5) | 10.8T | 0 | +600B (+5.9%) |
-| 5 | [openai/gpt-6-luna](https://openrouter.ai/openai/gpt-6-luna) | 7.87T | ↑1 | +140B (+1.8%) |
-| 6 | [tencent/hy4-flash](https://openrouter.ai/tencent/hy4-flash) | 7.66T | ↓1 | -370B (-4.6%) |
-| 7 | [moonshotai/kimi-k3.1-pro](https://openrouter.ai/moonshotai/kimi-k3.1-pro) | 6.72T | 0 | +810B (+13.7%) |
-| 8 | [nvidia/nemotron-3-ultra-550b-a55b:free](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free) | 4.47T | 0 | -100B (-2.2%) |
-| 9 | [minimax/minimax-m3.1-flash](https://openrouter.ai/minimax/minimax-m3.1-flash) | 4.35T | 0 | -50B (-1.1%) |
-| 10 | [anthropic/claude-haiku-5.5](https://openrouter.ai/anthropic/claude-haiku-5.5) | 3.52T | 新入榜 | 未知 |
+| 1 | [deepseek/deepseek-v4.1-flash-1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) | 69.8T | 0 | -1.9T (-2.6%) |
+| 2 | [z-ai/glm-5.3-flash](https://openrouter.ai/z-ai/glm-5.3-flash) | 13.8T | 0 | -600B (-4.2%) |
+| 3 | [deepseek/deepseek-v4.1-flash](https://openrouter.ai/deepseek/deepseek-v4.1-flash) | 12.6T | 0 | 0 (+0.0%) |
+| 4 | [anthropic/claude-opus-5.5](https://openrouter.ai/anthropic/claude-opus-5.5) | 11.2T | 0 | +400B (+3.7%) |
+| 5 | [openai/gpt-6-luna](https://openrouter.ai/openai/gpt-6-luna) | 8.01T | 0 | +140B (+1.8%) |
+| 6 | [tencent/hy4-flash](https://openrouter.ai/tencent/hy4-flash) | 7.5T | 0 | -160B (-2.1%) |
+| 7 | [moonshotai/kimi-k3.1-pro](https://openrouter.ai/moonshotai/kimi-k3.1-pro) | 7.41T | 0 | +690B (+10.3%) |
+| 8 | [minimax/minimax-m3.1-flash](https://openrouter.ai/minimax/minimax-m3.1-flash) | 4.47T | ↑1 | +120B (+2.8%) |
+| 9 | [nvidia/nemotron-3-ultra-550b-a55b:free](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free) | 4.3T | ↓1 | -170B (-3.8%) |
+| 10 | [meta/muse-ember-1.1:free](https://openrouter.ai/meta/muse-ember-1.1:free) | 4.25T | 新入榜 | 未知 |
 
 ## Arena 智能体
 
 | 排名 | 模型 | 百分比 | 名次变化 | 数值变化 |
 | ---: | :--- | ---: | :--- | :--- |
-| 1 | Claude Fable 5.2 (Max) | 32.99% | 0 | -0.18 pp |
-| 2 | Claude Opus 5.5 (Max) | 25.58% | 0 | -0.27 pp |
-| 3 | Gemini 4 Carbon (High) | 20.96% | ↑1 | +0.38 pp |
-| 4 | Gemini 4 Neon (xHigh) | 20.84% | ↓1 | -0.59 pp |
-| 5 | Claude Sonnet 5.5 (Max) | 18.46% | 0 | -0.42 pp |
-| 6 | Claude Opus 5.5 (High) | 18.06% | 0 | +0.15 pp |
-| 7 | Claude Fable 5.1 (Max) | 17.28% | ↑1 | +0.02 pp |
-| 8 | GPT-6 Astra (Max) | 17.11% | ↓1 | -0.56 pp |
-| 9 | Gemini 4 Hydrogen (xHigh) | 16.76% | 0 | +0.40 pp |
-| 10 | GPT-6.1 Sol (Max) | 13.56% | 0 | -0.15 pp |
+| 1 | Claude Fable 5.2 (Max) | 33.11% | 0 | +0.13 pp |
+| 2 | Claude Opus 5.5 (Max) | 25.99% | 0 | +0.41 pp |
+| 3 | Gemini 4 Carbon (High) | 21.00% | 0 | +0.04 pp |
+| 4 | Gemini 4 Neon (xHigh) | 20.89% | 0 | +0.06 pp |
+| 5 | Claude Sonnet 5.5 (Max) | 18.42% | 0 | -0.03 pp |
+| 6 | Claude Opus 5.5 (High) | 18.15% | 0 | +0.09 pp |
+| 7 | Claude Fable 5.1 (Max) | 17.11% | 0 | -0.18 pp |
+| 8 | GPT-6 Astra (Max) | 16.88% | 0 | -0.23 pp |
+| 9 | Gemini 4 Hydrogen (xHigh) | 16.80% | 0 | +0.04 pp |
+| 10 | GPT-6.1 Sol (Max) | 13.54% | 0 | -0.02 pp |
 
 ## Arena 文本
 
@@ -49,16 +49,16 @@
 
 | 排名 | 模型 | Arena 分数 | 名次变化 | 数值变化 |
 | ---: | :--- | ---: | :--- | :--- |
-| 1 | Claude Fable 5.2 (xHigh) | 1,817.2 | 0 | 0.0 |
-| 2 | Claude Opus 5.5 (Max) | 1,817.0 | 0 | 0.0 |
-| 3 | Claude Sonnet 5.5 (xHigh) | 1,772.0 | 0 | 0.0 |
-| 4 | GPT-6.2 Astra (Max) | 1,769.3 | 0 | 0.0 |
-| 5 | GPT-6 Astra (Max) | 1,764.4 | 0 | 0.0 |
-| 6 | Gemini 4 Neon (xHigh) | 1,758.9 | 0 | 0.0 |
-| 7 | Gemini 4 Carbon (High) | 1,758.1 | 0 | 0.0 |
-| 8 | GPT-6.2 Sol (Max) | 1,752.9 | 0 | 0.0 |
-| 9 | GPT-6.1 Sol (Max) | 1,747.2 | 0 | 0.0 |
-| 10 | Qwen4-Max (xHigh) | 1,743.9 | 0 | 0.0 |
+| 1 | Claude Opus 5.5 (Max) | 1,817.4 | ↑1 | +0.3 |
+| 2 | Claude Fable 5.2 (xHigh) | 1,815.5 | ↓1 | -1.7 |
+| 3 | GPT-6.2 Astra (Max) | 1,772.2 | ↑1 | +2.9 |
+| 4 | Claude Sonnet 5.5 (xHigh) | 1,771.6 | ↓1 | -0.4 |
+| 5 | GPT-6 Astra (Max) | 1,764.7 | 0 | +0.3 |
+| 6 | Gemini 4 Neon (xHigh) | 1,761.0 | 0 | +2.2 |
+| 7 | Gemini 4 Carbon (High) | 1,758.3 | 0 | +0.3 |
+| 8 | GPT-6.2 Sol (Max) | 1,752.6 | 0 | -0.2 |
+| 9 | GPT-6.1 Sol (Max) | 1,748.3 | 0 | +1.1 |
+| 10 | Claude Fable 5.1 (Max) | 1,742.5 | ↑1 | +1.1 |
 
 ## Arena 视觉
 
@@ -200,17 +200,17 @@
 
 | 排名 | 模型 | 分钟/任务 | 名次变化 | 数值变化 |
 | ---: | :--- | ---: | :--- | :--- |
-| 1 | GPT-6 Luna (low) (OpenAI) | 0.4 | 0 | 0 (+0.0%) |
+| 1 | GPT-6 Luna (low) (OpenAI) | 0.5 | 0 | +0.1 (+25.0%) |
 | 2 | gpt-oss-120b (high) (Cerebras) | 0.9 | 0 | 0 (+0.0%) |
-| 3 | Gemini 4 Hydrogen (low) (Google) | 1.3 | ↑2 | -0.1 (-7.1%) |
-| 3 | GPT-6.1 Terra (low) (OpenAI) | 1.3 | 0 | +0.1 (+8.3%) |
-| 3 | Beam 1.0 (NVFP4) (Baseten) | 1.3 | ↑1 | 0 (+0.0%) |
-| 6 | GPT-6 Luna (non-reasoning) (OpenAI) | 1.4 | ↑1 | -0.1 (-6.7%) |
-| 6 | Beam 1.0 (NVFP4) (CoreWeave) | 1.4 | ↓1 | 0 (+0.0%) |
-| 6 | Beam 1.0 (NVFP4) (Nebius) | 1.4 | ↑1 | -0.1 (-6.7%) |
-| 9 | Gemini 3.5 Flash-Lite AI Studio (Google) | 1.5 | ↓2 | 0 (+0.0%) |
-| 10 | GPT-6.2 Sol (low) (OpenAI) | 1.7 | 0 | +0.1 (+6.2%) |
-| 10 | Beam 1.0 (NVFP4) (Together AI) | 1.7 | ↑1 | 0 (+0.0%) |
+| 3 | Gemini 4 Hydrogen (low) (Google) | 1.3 | 0 | 0 (+0.0%) |
+| 3 | GPT-6.1 Terra (low) (OpenAI) | 1.3 | 0 | 0 (+0.0%) |
+| 3 | Beam 1.0 (NVFP4) (Baseten) | 1.3 | 0 | 0 (+0.0%) |
+| 6 | GPT-6 Luna (non-reasoning) (OpenAI) | 1.4 | 0 | 0 (+0.0%) |
+| 6 | Beam 1.0 (NVFP4) (CoreWeave) | 1.4 | 0 | 0 (+0.0%) |
+| 8 | Gemini 3.5 Flash-Lite AI Studio (Google) | 1.5 | ↑1 | 0 (+0.0%) |
+| 9 | Beam 1.0 (NVFP4) (Nebius) | 1.6 | ↓3 | +0.2 (+14.3%) |
+| 10 | GPT-6.2 Sol (low) (OpenAI) | 1.8 | 0 | +0.1 (+5.9%) |
+| 10 | Beam 1.0 (NVFP4) (Together AI) | 1.8 | 0 | +0.1 (+5.9%) |
 
 ## Artificial Analysis 任务成本
 
@@ -222,7 +222,7 @@
 | 1 | MiniCPM5-15B-A2.5B (Global) (OpenBMB) | 0 | 0 | 0 |
 | 1 | MiniCPM5-15B-A2.5B (OpenBMB) | 0 | 0 | 0 |
 | 1 | North Mini Code (Cohere) | 0 | 0 | 0 |
-| 7 | GPT-6 Luna (low) (OpenAI) | 0.0051 | 0 | 0 (+0.0%) |
+| 7 | GPT-6 Luna (low) (OpenAI) | 0.0056 | 0 | +0.0005 (+9.8%) |
 | 8 | Tencent Hy4 Flash (DeepInfra) | 0.0369 | 0 | 0 (+0.0%) |
 | 9 | Mistral Small 4 (Mistral) | 0.0399 | 0 | 0 (+0.0%) |
 | 10 | Tencent Hy4 Flash (Fireworks) | 0.0418 | 0 | 0 (+0.0%) |
