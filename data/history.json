@@ -6,7 +6,7 @@
       "source": "openrouter",
       "url": "https://openrouter.ai/rankings?view=week",
       "method": "public_html",
-      "fetched_at": "2026-12-19T07:56:37+00:00",
+      "fetched_at": "2026-12-20T08:12:44+00:00",
       "boards": {
         "Usage": {
           "scope": "openrouter:html:week",
@@ -19,85 +19,85 @@
               "rank": 1,
               "model_id": "deepseek/deepseek-v4.1-flash-1214",
               "name": "DeepSeek V4.1 Flash 1214",
-              "score": 85100000000000,
-              "tokens_display": "85.1T tokens",
+              "score": 98300000000000,
+              "tokens_display": "98.3T tokens",
               "growth": "new"
             },
             {
               "rank": 2,
               "model_id": "deepseek/deepseek-v4.1-flash-1017",
               "name": "DeepSeek V4.1 Flash 1017",
-              "score": 66599999999999,
-              "tokens_display": "66.6T tokens",
-              "growth": "-9%"
+              "score": 58100000000000,
+              "tokens_display": "58.1T tokens",
+              "growth": "-27%"
             },
             {
               "rank": 3,
               "model_id": "meta/muse-ember-1.1:free",
               "name": "Muse Ember 1.1 (free)",
-              "score": 16500000000000,
-              "tokens_display": "16.5T tokens",
-              "growth": "+121%"
+              "score": 13000000000000,
+              "tokens_display": "13T tokens",
+              "growth": "+18%"
             },
             {
               "rank": 4,
               "model_id": "deepseek/deepseek-v4.1-flash",
               "name": "DeepSeek V4.1 Flash",
-              "score": 11700000000000,
-              "tokens_display": "11.7T tokens",
+              "score": 11600000000000,
+              "tokens_display": "11.6T tokens",
               "growth": "-8%"
             },
             {
               "rank": 5,
               "model_id": "z-ai/glm-5.3-flash",
               "name": "GLM 5.3 Flash",
-              "score": 10600000000000,
-              "tokens_display": "10.6T tokens",
-              "growth": "-26%"
+              "score": 9990000000000,
+              "tokens_display": "9.99T tokens",
+              "growth": "-30%"
             },
             {
               "rank": 6,
               "model_id": "anthropic/claude-opus-5.5",
               "name": "Claude Opus 5.5",
-              "score": 9390000000000,
-              "tokens_display": "9.39T tokens",
-              "growth": "-19%"
+              "score": 9140000000000,
+              "tokens_display": "9.14T tokens",
+              "growth": "-23%"
             },
             {
               "rank": 7,
               "model_id": "openai/gpt-6-luna",
               "name": "GPT-6 Luna",
-              "score": 8680000000000,
-              "tokens_display": "8.68T tokens",
-              "growth": "+9%"
+              "score": 8609999999999,
+              "tokens_display": "8.61T tokens",
+              "growth": "+6%"
             },
             {
               "rank": 8,
               "model_id": "tencent/hy4-flash",
               "name": "Hy4 flash",
-              "score": 6360000000000,
-              "tokens_display": "6.36T tokens",
-              "growth": "-14%"
+              "score": 6370000000000,
+              "tokens_display": "6.37T tokens",
+              "growth": "-13%"
             },
             {
               "rank": 9,
               "model_id": "moonshotai/kimi-k3.1-pro",
               "name": "Kimi K3.1 Pro",
-              "score": 5500000000000,
-              "tokens_display": "5.5T tokens",
-              "growth": "-27%"
+              "score": 4610000000000,
+              "tokens_display": "4.61T tokens",
+              "growth": "-45%"
             },
             {
               "rank": 10,
               "model_id": "typesafe/jev-1.13",
               "name": "Jev 1.13",
-              "score": 4320000000000,
-              "tokens_display": "4.32T tokens",
-              "growth": "+43%"
+              "score": 4260000000000,
+              "tokens_display": "4.26T tokens",
+              "growth": "+42%"
             }
           ],
           "coverage": "top10",
-          "fetched_at": "2026-12-19T07:56:37+00:00",
+          "fetched_at": "2026-12-20T08:12:44+00:00",
           "method": "public_html"
         }
       },
@@ -108,7 +108,7 @@
       "source": "lmsys",
       "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
       "method": "official_dataset",
-      "fetched_at": "2026-12-19T07:56:40+00:00",
+      "fetched_at": "2026-12-20T08:12:45+00:00",
       "boards": {
         "Agent": {
           "scope": "arena:agent:overall",
@@ -669,7 +669,7 @@
           ],
           "coverage": "rank<=50",
           "population": 78,
-          "fetched_at": "2026-12-19T07:56:40+00:00",
+          "fetched_at": "2026-12-20T08:12:45+00:00",
           "method": "official_dataset"
         },
         "Text": {
@@ -1231,7 +1231,7 @@
           ],
           "coverage": "rank<=50",
           "population": 431,
-          "fetched_at": "2026-12-19T07:56:40+00:00",
+          "fetched_at": "2026-12-20T08:12:45+00:00",
           "method": "official_dataset"
         },
         "WebDev": {
@@ -1793,7 +1793,7 @@
           ],
           "coverage": "rank<=50",
           "population": 173,
-          "fetched_at": "2026-12-19T07:56:40+00:00",
+          "fetched_at": "2026-12-20T08:12:45+00:00",
           "method": "official_dataset"
         },
         "Vision": {
@@ -2355,7 +2355,7 @@
           ],
           "coverage": "rank<=50",
           "population": 170,
-          "fetched_at": "2026-12-19T07:56:40+00:00",
+          "fetched_at": "2026-12-20T08:12:45+00:00",
           "method": "official_dataset"
         },
         "Document": {
@@ -2895,7 +2895,7 @@
           ],
           "coverage": "rank<=50",
           "population": 48,
-          "fetched_at": "2026-12-19T07:56:40+00:00",
+          "fetched_at": "2026-12-20T08:12:45+00:00",
           "method": "official_dataset"
         },
         "Search": {
@@ -3402,7 +3402,7 @@
           ],
           "coverage": "rank<=50",
           "population": 45,
-          "fetched_at": "2026-12-19T07:56:40+00:00",
+          "fetched_at": "2026-12-20T08:12:45+00:00",
           "method": "official_dataset"
         },
         "Text-to-Image": {
@@ -3964,7 +3964,7 @@
           ],
           "coverage": "rank<=50",
           "population": 90,
-          "fetched_at": "2026-12-19T07:56:40+00:00",
+          "fetched_at": "2026-12-20T08:12:45+00:00",
           "method": "official_dataset"
         },
         "Image Edit": {
@@ -4526,7 +4526,7 @@
           ],
           "coverage": "rank<=50",
           "population": 67,
-          "fetched_at": "2026-12-19T07:56:40+00:00",
+          "fetched_at": "2026-12-20T08:12:45+00:00",
           "method": "official_dataset"
         },
         "Text-to-Video": {
@@ -5088,7 +5088,7 @@
           ],
           "coverage": "rank<=50",
           "population": 52,
-          "fetched_at": "2026-12-19T07:56:40+00:00",
+          "fetched_at": "2026-12-20T08:12:45+00:00",
           "method": "official_dataset"
         },
         "Image-to-Video": {
@@ -5650,7 +5650,7 @@
           ],
           "coverage": "rank<=50",
           "population": 52,
-          "fetched_at": "2026-12-19T07:56:40+00:00",
+          "fetched_at": "2026-12-20T08:12:45+00:00",
           "method": "official_dataset"
         },
         "Video Edit": {
@@ -5805,7 +5805,7 @@
           ],
           "coverage": "rank<=50",
           "population": 13,
-          "fetched_at": "2026-12-19T07:56:40+00:00",
+          "fetched_at": "2026-12-20T08:12:45+00:00",
           "method": "official_dataset"
         }
       },
@@ -5817,7 +5817,7 @@
       "source": "artalanaly",
       "url": "https://artificialanalysis.ai/embed/llm-performance-leaderboard",
       "method": "public_html",
-      "fetched_at": "2026-12-19T07:56:38+00:00",
+      "fetched_at": "2026-12-20T08:12:45+00:00",
       "boards": {
         "Intelligence": {
           "scope": "aa:html:intelligence",
@@ -6139,7 +6139,7 @@
             }
           ],
           "coverage": "rank<=50",
-          "fetched_at": "2026-12-19T07:56:38+00:00",
+          "fetched_at": "2026-12-20T08:12:45+00:00",
           "method": "public_html"
         },
         "Speed": {
@@ -6761,7 +6761,7 @@
             }
           ],
           "coverage": "rank<=50",
-          "fetched_at": "2026-12-19T07:56:38+00:00",
+          "fetched_at": "2026-12-20T08:12:45+00:00",
           "method": "public_html"
         },
         "TimePerTask": {
@@ -6786,13 +6786,13 @@
               "model_id": "/models/gemini-helium|Gemini Helium (low)|/providers/google",
               "name": "Gemini Helium (low) (Google)",
               "rank": 3,
-              "score": 1.0
+              "score": 1.1
             },
             {
               "model_id": "/models/gpt-6-3-astra|GPT-6.3 Astra (low)|/providers/openai",
               "name": "GPT-6.3 Astra (low) (OpenAI)",
               "rank": 4,
-              "score": 1.3
+              "score": 1.2
             },
             {
               "model_id": "/models/gemini-4-hydrogen|Gemini 4 Hydrogen (low)|/providers/google",
@@ -6822,49 +6822,49 @@
               "model_id": "/models/gpt-6-1-terra|GPT-6.1 Terra (low)|/providers/openai",
               "name": "GPT-6.1 Terra (low) (OpenAI)",
               "rank": 9,
-              "score": 1.9
+              "score": 1.8
+            },
+            {
+              "model_id": "/models/gpt-6-2-sol|GPT-6.2 Sol (low)|/providers/openai",
+              "name": "GPT-6.2 Sol (low) (OpenAI)",
+              "rank": 10,
+              "score": 2.2
+            },
+            {
+              "model_id": "/models/gpt-6-luna|GPT-6 Luna (non-reasoning)|/providers/openai",
+              "name": "GPT-6 Luna (non-reasoning) (OpenAI)",
+              "rank": 10,
+              "score": 2.2
             },
             {
               "model_id": "/models/reflection-beam|Beam 1.0 (NVFP4)|/providers/togetherai",
               "name": "Beam 1.0 (NVFP4) (Together AI)",
               "rank": 10,
-              "score": 2.1
+              "score": 2.2
             },
             {
               "model_id": "/models/glm-5-3-flash|GLM-5.3-Flash (max) (FP4)|/providers/lithos-ai",
               "name": "GLM-5.3-Flash (max) (FP4) (LithosAI)",
-              "rank": 11,
-              "score": 2.3
-            },
-            {
-              "model_id": "/models/gpt-6-luna|GPT-6 Luna (non-reasoning)|/providers/openai",
-              "name": "GPT-6 Luna (non-reasoning) (OpenAI)",
-              "rank": 11,
+              "rank": 13,
               "score": 2.3
             },
             {
               "model_id": "/models/glm-5-3-flash|GLM-5.3-Flash (max) (FP4, ULTRA)|/providers/lithos-ai",
               "name": "GLM-5.3-Flash (max) (FP4, ULTRA) (LithosAI)",
               "rank": 13,
-              "score": 2.4
-            },
-            {
-              "model_id": "/models/gpt-6-2-sol|GPT-6.2 Sol (low)|/providers/openai",
-              "name": "GPT-6.2 Sol (low) (OpenAI)",
-              "rank": 13,
-              "score": 2.4
-            },
-            {
-              "model_id": "/models/north-mini-code|North Mini Code|/providers/cohere",
-              "name": "North Mini Code (Cohere)",
-              "rank": 13,
-              "score": 2.4
+              "score": 2.3
             },
             {
               "model_id": "/models/glm-5-3-flash|GLM-5.3-Flash (max) (FP4, ULTRA CHAT)|/providers/lithos-ai",
               "name": "GLM-5.3-Flash (max) (FP4, ULTRA CHAT) (LithosAI)",
-              "rank": 16,
-              "score": 2.6
+              "rank": 15,
+              "score": 2.5
+            },
+            {
+              "model_id": "/models/north-mini-code|North Mini Code|/providers/cohere",
+              "name": "North Mini Code (Cohere)",
+              "rank": 15,
+              "score": 2.5
             },
             {
               "model_id": "/models/claude-haiku-5-5|Claude Haiku 5.5 (low)|/providers/anthropic",
@@ -6873,10 +6873,16 @@
               "score": 2.9
             },
             {
-              "model_id": "/models/gemini-helium|Gemini Helium (medium)|/providers/google",
-              "name": "Gemini Helium (medium) (Google)",
+              "model_id": "/models/gpt-6-luna|GPT-6 Luna (non-reasoning)|/providers/azure",
+              "name": "GPT-6 Luna (non-reasoning) (Microsoft Azure)",
               "rank": 17,
               "score": 2.9
+            },
+            {
+              "model_id": "/models/gemini-helium|Gemini Helium (medium)|/providers/google",
+              "name": "Gemini Helium (medium) (Google)",
+              "rank": 19,
+              "score": 3.0
             },
             {
               "model_id": "/models/gpt-6-3-astra|GPT-6.3 Astra (medium)|/providers/openai",
@@ -6887,79 +6893,73 @@
             {
               "model_id": "/models/claude-sonnet-5-5|Claude Sonnet 5.5 (low)|/providers/azure",
               "name": "Claude Sonnet 5.5 (low) (Microsoft Azure)",
-              "rank": 20,
+              "rank": 21,
               "score": 3.1
             },
             {
               "model_id": "/models/claude-sonnet-5-5|Claude Sonnet 5.5 (low)|/providers/google",
               "name": "Claude Sonnet 5.5 (low) (Google)",
-              "rank": 21,
+              "rank": 22,
+              "score": 3.2
+            },
+            {
+              "model_id": "/models/gpt-6-luna|GPT-6 Luna (medium)|/providers/openai",
+              "name": "GPT-6 Luna (medium) (OpenAI)",
+              "rank": 22,
               "score": 3.2
             },
             {
               "model_id": "/models/claude-sonnet-5-5|Claude Sonnet 5.5 (low)|/providers/amazon_bedrock",
               "name": "Claude Sonnet 5.5 (low) (Amazon Bedrock)",
-              "rank": 22,
-              "score": 3.3
-            },
-            {
-              "model_id": "/models/gpt-6-luna|GPT-6 Luna (non-reasoning)|/providers/azure",
-              "name": "GPT-6 Luna (non-reasoning) (Microsoft Azure)",
-              "rank": 22,
+              "rank": 24,
               "score": 3.3
             },
             {
               "model_id": "/models/reflection-beam|Beam 1.0|/providers/digitalocean",
               "name": "Beam 1.0 (DigitalOcean)",
-              "rank": 22,
+              "rank": 24,
               "score": 3.3
             },
             {
               "model_id": "/models/claude-sonnet-5-5|Claude Sonnet 5.5 (low)|/providers/anthropic",
               "name": "Claude Sonnet 5.5 (low) (Anthropic)",
-              "rank": 25,
+              "rank": 26,
               "score": 3.4
             },
             {
-              "model_id": "/models/gpt-6-luna|GPT-6 Luna (medium)|/providers/openai",
-              "name": "GPT-6 Luna (medium) (OpenAI)",
-              "rank": 25,
+              "model_id": "/models/command-a-plus|Command A+|/providers/cohere",
+              "name": "Command A+ (Cohere)",
+              "rank": 26,
               "score": 3.4
             },
             {
               "model_id": "/models/kimi-k3-1-pro|Kimi K3.1 Pro|/providers/systalyze",
               "name": "Kimi K3.1 Pro (Systalyze)",
-              "rank": 25,
+              "rank": 26,
+              "score": 3.4
+            },
+            {
+              "model_id": "/models/nemotron-3-5-super-vl|Nemotron 3.5 Super VL (NVFP4)|/providers/coreweave",
+              "name": "Nemotron 3.5 Super VL (NVFP4) (CoreWeave)",
+              "rank": 26,
               "score": 3.4
             },
             {
               "model_id": "/models/claude-opus-5-5|Claude Opus 5.5 (low)|/providers/azure",
               "name": "Claude Opus 5.5 (low) (Microsoft Azure)",
-              "rank": 28,
-              "score": 3.5
-            },
-            {
-              "model_id": "/models/command-a-plus|Command A+|/providers/cohere",
-              "name": "Command A+ (Cohere)",
-              "rank": 28,
+              "rank": 30,
               "score": 3.5
             },
             {
               "model_id": "/models/gemini-4-neon|Gemini 4 Neon (low)|/providers/google",
               "name": "Gemini 4 Neon (low) (Google)",
-              "rank": 28,
-              "score": 3.5
-            },
-            {
-              "model_id": "/models/nemotron-3-5-super-vl|Nemotron 3.5 Super VL (NVFP4)|/providers/coreweave",
-              "name": "Nemotron 3.5 Super VL (NVFP4) (CoreWeave)",
-              "rank": 28,
+              "rank": 30,
               "score": 3.5
             },
             {
               "model_id": "/models/nemotron-3-5-super-vl|Nemotron 3.5 Super VL|/providers/baseten",
               "name": "Nemotron 3.5 Super VL (Baseten)",
-              "rank": 28,
+              "rank": 30,
               "score": 3.5
             },
             {
@@ -6975,116 +6975,104 @@
               "score": 3.7
             },
             {
-              "model_id": "/models/claude-opus-5-5|Claude Opus 5.5 (low)|/providers/amazon_bedrock",
-              "name": "Claude Opus 5.5 (low) (Amazon Bedrock)",
-              "rank": 35,
-              "score": 3.8
-            },
-            {
               "model_id": "/models/gpt-6-1-terra|GPT-6.1 Terra (non-reasoning)|/providers/openai",
               "name": "GPT-6.1 Terra (non-reasoning) (OpenAI)",
-              "rank": 35,
-              "score": 3.8
+              "rank": 34,
+              "score": 3.7
+            },
+            {
+              "model_id": "/models/claude-opus-5-5|Claude Opus 5.5 (low)|/providers/amazon_bedrock",
+              "name": "Claude Opus 5.5 (low) (Amazon Bedrock)",
+              "rank": 36,
+              "score": 3.9
             },
             {
               "model_id": "/models/gemini-4-hydrogen|Gemini 4 Hydrogen (medium)|/providers/google",
               "name": "Gemini 4 Hydrogen (medium) (Google)",
               "rank": 37,
-              "score": 4.2
-            },
-            {
-              "model_id": "/models/glm-5-4|GLM-5.4 (max)|/providers/modal",
-              "name": "GLM-5.4 (max) (Modal)",
-              "rank": 38,
-              "score": 4.3
+              "score": 4.0
             },
             {
               "model_id": "/models/deepseek-v4-1-flash|DeepSeek V4.1 Flash 1214 (max) (ULTRAFAST)|/providers/fireworks",
               "name": "DeepSeek V4.1 Flash 1214 (max) (ULTRAFAST) (Fireworks)",
-              "rank": 39,
-              "score": 4.4
+              "rank": 38,
+              "score": 4.2
             },
             {
               "model_id": "/models/glm-5-4|GLM-5.4 (max)|/providers/systalyze",
               "name": "GLM-5.4 (max) (Systalyze)",
-              "rank": 40,
-              "score": 4.5
-            },
-            {
-              "model_id": "/models/gpt-6-2-sol|GPT-6.2 Sol (max) (Ultrafast)|/providers/openai",
-              "name": "GPT-6.2 Sol (max) (Ultrafast) (OpenAI)",
-              "rank": 40,
-              "score": 4.5
+              "rank": 39,
+              "score": 4.3
             },
             {
               "model_id": "/models/gpt-6-2-sol|GPT-6.2 Sol (medium)|/providers/openai",
               "name": "GPT-6.2 Sol (medium) (OpenAI)",
-              "rank": 40,
-              "score": 4.5
+              "rank": 39,
+              "score": 4.3
+            },
+            {
+              "model_id": "/models/nemotron-3-5-super-vl|Nemotron 3.5 Super VL (NVFP4)|/providers/togetherai",
+              "name": "Nemotron 3.5 Super VL (NVFP4) (Together AI)",
+              "rank": 39,
+              "score": 4.3
+            },
+            {
+              "model_id": "/models/glm-5-4|GLM-5.4 (max)|/providers/modal",
+              "name": "GLM-5.4 (max) (Modal)",
+              "rank": 42,
+              "score": 4.4
             },
             {
               "model_id": "/models/glm-5-3-flash|GLM-5.3-Flash (max)|/providers/gmi",
               "name": "GLM-5.3-Flash (max) (GMI)",
               "rank": 43,
-              "score": 4.6
-            },
-            {
-              "model_id": "/models/nemotron-3-5-super-vl|Nemotron 3.5 Super VL (NVFP4)|/providers/togetherai",
-              "name": "Nemotron 3.5 Super VL (NVFP4) (Together AI)",
-              "rank": 43,
-              "score": 4.6
-            },
-            {
-              "model_id": "/models/claude-sonnet-5-5|Claude Sonnet 5.5 (medium)|/providers/anthropic",
-              "name": "Claude Sonnet 5.5 (medium) (Anthropic)",
-              "rank": 45,
-              "score": 4.7
+              "score": 4.5
             },
             {
               "model_id": "/models/gpt-6-1-terra|GPT-6.1 Terra (medium)|/providers/openai",
               "name": "GPT-6.1 Terra (medium) (OpenAI)",
-              "rank": 45,
+              "rank": 43,
+              "score": 4.5
+            },
+            {
+              "model_id": "/models/gpt-6-2-sol|GPT-6.2 Sol (max) (Ultrafast)|/providers/openai",
+              "name": "GPT-6.2 Sol (max) (Ultrafast) (OpenAI)",
+              "rank": 43,
+              "score": 4.5
+            },
+            {
+              "model_id": "/models/claude-sonnet-5-5|Claude Sonnet 5.5 (medium)|/providers/anthropic",
+              "name": "Claude Sonnet 5.5 (medium) (Anthropic)",
+              "rank": 46,
               "score": 4.7
             },
             {
-              "model_id": "/models/kimi-k3-1-pro|Kimi K3.1 Pro (FAST)|/providers/databricks",
-              "name": "Kimi K3.1 Pro (FAST) (Databricks)",
+              "model_id": "/models/deepseek-v4-1-flash|DeepSeek V4.1 Flash 1214 (max) (ULTRA CHAT)|/providers/lithos-ai",
+              "name": "DeepSeek V4.1 Flash 1214 (max) (ULTRA CHAT) (LithosAI)",
               "rank": 47,
               "score": 4.8
             },
             {
-              "model_id": "/models/nemotron-3-5-super-vl|Nemotron 3.5 Super VL|/providers/nebius",
-              "name": "Nemotron 3.5 Super VL (Nebius)",
-              "rank": 48,
+              "model_id": "/models/nemotron-3-5-super-vl|Nemotron 3.5 Super VL|/providers/deepinfra",
+              "name": "Nemotron 3.5 Super VL (DeepInfra)",
+              "rank": 47,
+              "score": 4.8
+            },
+            {
+              "model_id": "/models/kimi-k3-1-pro|Kimi K3.1 Pro (FAST)|/providers/databricks",
+              "name": "Kimi K3.1 Pro (FAST) (Databricks)",
+              "rank": 49,
               "score": 4.9
             },
             {
-              "model_id": "/models/kimi-k3-1-pro|Kimi K3.1 Pro (ULTRA)|/providers/lithos-ai",
-              "name": "Kimi K3.1 Pro (ULTRA) (LithosAI)",
+              "model_id": "/models/nemotron-3-5-super-vl|Nemotron 3.5 Super VL|/providers/nebius",
+              "name": "Nemotron 3.5 Super VL (Nebius)",
               "rank": 49,
-              "score": 5.0
-            },
-            {
-              "model_id": "/models/claude-haiku-5-5|Claude Haiku 5.5 (medium)|/providers/anthropic",
-              "name": "Claude Haiku 5.5 (medium) (Anthropic)",
-              "rank": 50,
-              "score": 5.1
-            },
-            {
-              "model_id": "/models/gpt-6-3-astra|GPT-6.3 Astra (high)|/providers/openai",
-              "name": "GPT-6.3 Astra (high) (OpenAI)",
-              "rank": 50,
-              "score": 5.1
-            },
-            {
-              "model_id": "/models/nemotron-3-5-super-vl|Nemotron 3.5 Super VL|/providers/deepinfra",
-              "name": "Nemotron 3.5 Super VL (DeepInfra)",
-              "rank": 50,
-              "score": 5.1
+              "score": 4.9
             }
           ],
           "coverage": "rank<=50",
-          "fetched_at": "2026-12-19T07:56:38+00:00",
+          "fetched_at": "2026-12-20T08:12:45+00:00",
           "method": "public_html"
         }
       },
